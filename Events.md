@@ -33,14 +33,15 @@ Each Event Source supports different types of event
 
 ### Event
 
-| Attribute      | Description                                                                                                                          | Source                               | Method                        | Ref  |
-|----------------|--------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------|-------------------------------|------|
-| span_id        | The operation that each event belongs to. ie. issue id, build id.                                                                    | client defined                       | SpanID() *string              | LINK |
-| parent_span_id | (optional) The operation that causes this  current operation.                                                                        | client defined: value is a `span_id` | ParentSpanID() *string        | LINK |
-| is_error       | Is this event a "failure"?                                                                                                           | integration specific                 | IsError() bool                | LINK |
-| state          | The current action state ie start, end,  intermidiary                                                                                | integration specific                 | State() traces.SpanState      | LINK |
-| trace_id       | (optional) How other spans can reference this span. The trace_id will be of form: `vstrace-{{ EVENT_SOURCE }}-{{ SPAN_IDENTIFIER }}` | integration specific                 | TraceID() *string             | LINK |
-| tags           | Metadata about the current operation.                                                                                                | integration specific                 | Tags() map[string]interface{} | LINK |
+| Attribute      | Description                                                                                                                          | Source                                 | Method                                 | Ref  |
+|----------------|--------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|----------------------------------------|------|
+| span_id        | The operation that each event belongs to. ie. issue id, build id. Must be completely unique across all event sources.                | client defined                         | SpanID() (string, error)               | LINK |
+| parent_span_id | (optional) The operation that causes this  current operation.                                                                        | client defined: value is a `span_id`   | ParentSpanID() ( *string, error)       | LINK |
+| is_error       | Is this event a "failure"?                                                                                                           | integration specific                   | IsError() (bool, error)                | LINK |
+| state          | The current action state ie start, end,  intermidiary                                                                                | integration specific                   | State() (traces.SpanState, error)      | LINK |
+| trace_id       | (optional) How other spans can reference this span. The trace_id will be of form: `vstrace-{{ EVENT_SOURCE }}-{{ SPAN_IDENTIFIER }}` | integration specific / client defined  | TraceID() (*string, error)             | LINK |
+| tags           | Metadata about the current operation.                                                                                                | integration specific  / client defined | Tags() (map[string]interface{}, error) | LINK |
+| operation_name | A supported operation type (issue, pull_request, build, deploy).                                                                     | ValueStream defined                    | OperationName() string                 | LINK |
 
 ### Span Storage
 
