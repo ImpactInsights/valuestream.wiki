@@ -33,7 +33,7 @@ Each Event Source supports different types of event
 
 | Attribute    | Description                                                        | Source         | Method               | Ref  |
 |--------------|--------------------------------------------------------------------|----------------|----------------------|------|
-| operation_id | The operation that each event belongs to. ie. issue id, build id.  | client defined | OperationID() string | LINK |
+| span_id | The operation that each event belongs to. ie. issue id, build id.  | client defined | SpanID() string | LINK |
 |              |                                                                    |                |                      |      |
 |              |                                                                    |                |                      |      |
 
