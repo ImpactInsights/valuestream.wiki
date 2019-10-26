@@ -12,6 +12,8 @@ Events represent states of a single operation, the most important states are the
 
   When these states are associated through an operation.  In ValueStream's data model this operation is called a [Span](https://opentracing.io/docs/overview/spans/).
 
+A complete span is formed when both a start and an end event are received.
+
 To make this more concrete consider the case a software ticket.  
 
 
@@ -36,3 +38,8 @@ Each Event Source supports different types of event
 | span_id        | The operation that each event belongs to. ie. issue id, build id.  | client defined                       | SpanID() string       | LINK |
 | parent_span_id | (optional) The operation that causes this  current operation.      | client defined: value is a `span_id` | ParentSpanID() string | LINK |
 | is_error       | Is this event a "failure"?                                         | integration specific                 | IsError() bool        | LINK |
+
+
+### Span Storage
+
+Events are stored internally until they form a complete span or until the internal span store buffer fills. 
