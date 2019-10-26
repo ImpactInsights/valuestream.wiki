@@ -31,8 +31,8 @@ Each Event Source supports different types of event
 
 ### Event
 
-| Attribute      | Description                                                        | Source               | Method                | Ref  |
-|----------------|--------------------------------------------------------------------|----------------------|-----------------------|------|
-| span_id        | The operation that each event belongs to. ie. issue id, build id.  | client defined       | SpanID() string       | LINK |
-| parent_span_id | (optional) The operation that causes this  current operation.      | value is a `span_id` | ParentSpanID() string | LINK |
-|                |                                                                    |                      |                       |      |
+| Attribute      | Description                                                        | Source                               | Method                | Ref  |
+|----------------|--------------------------------------------------------------------|--------------------------------------|-----------------------|------|
+| span_id        | The operation that each event belongs to. ie. issue id, build id.  | client defined                       | SpanID() string       | LINK |
+| parent_span_id | (optional) The operation that causes this  current operation.      | client defined: value is a `span_id` | ParentSpanID() string | LINK |
+| is_error       | Is this event a "failure"?                                         | integration specific                 | IsError() bool        | LINK |
