@@ -29,10 +29,11 @@ Each Event Source supports different types of event
 
 ## Datamodel
 
+### Event
 
-| Method                  | Description                                      | Ref  |
-|-------------------------|--------------------------------------------------|------|
-| OperationID() -> string | Returns the operation that the events belong to. | LINK |
-|                         |                                                  |      |
-|                         |                                                  |      |
+| Attribute    | Description                                                        | Source         | Method               | Ref  |
+|--------------|--------------------------------------------------------------------|----------------|----------------------|------|
+| operation_id | The operation that each event belongs to. ie. issue id, build id.  | client defined | OperationID() string | LINK |
+|              |                                                                    |                |                      |      |
+|              |                                                                    |                |                      |      |
 
