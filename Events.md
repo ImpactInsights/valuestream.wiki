@@ -6,16 +6,13 @@ ValueStream works by subscribing to events from multiple different sources.  It 
 
 An event is an action.  It happens at a point in time.  
 
-Events represent states of a single logical action.  When these states are connected through an "identifier" they can be recorded as a single operation.  This operation is called a [Span](https://opentracing.io/docs/overview/spans/).
+Events represent states of a single operation, the most important states are the `start` and the `end` state:
 
-To make this more concrete consider the case of baking.  In order to bake materials need to be gathered & prepared, they need to be combined in a certain way and finally baked. If you don't like a messy kitchen the final step may be cleaning everything up.
+<< DIAGRAM OPERATION WITH START AND END STATE >>
 
-<< INSERT DIAGRAM OF EVENTS REQUIRED TO BAKE >>
+  When these states are associated through an operation.  In ValueStream's data model this operation is called a [Span](https://opentracing.io/docs/overview/spans/).
 
-Single logical operation of "baking" is composed of multiple discreet steps.  Pots and pans and ingredients could be got out actually baking. Dishes could be cleaned up without baking as well.  In order to bake there has to be a logical "start" and a logical "end":
-
-<< Diagram Start and End with aa reference to the logical concept of baking >>
-
+To make this more concrete consider the case a software ticket.  
 
 
 ## Sources
@@ -29,4 +26,13 @@ Single logical operation of "baking" is composed of multiple discreet steps.  Po
 ## Types
 
 Each Event Source supports different types of event
+
+## Datamodel
+
+
+| Method                  | Description                                      | Ref  |
+|-------------------------|--------------------------------------------------|------|
+| OperationID() -> string | Returns the operation that the events belong to. | LINK |
+|                         |                                                  |      |
+|                         |                                                  |      |
 
