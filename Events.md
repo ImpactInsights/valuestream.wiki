@@ -17,14 +17,6 @@ A complete span is formed when both a start and an end event are received.
 To make this more concrete consider the case a software ticket.  
 
 
-## Sources
-
-| Source  | Integration                                                                           |
-|---------|---------------------------------------------------------------------------------------|
-| Github  | [Webhooks](https://developer.github.com/webhooks/#events)                             |
-| Jenkins | [statistics-gatherer-plugin](https://github.com/jenkinsci/statistics-gatherer-plugin) |
-
-
 ## Types
 
 Each Event Source supports different types of event
