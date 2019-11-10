@@ -29,12 +29,12 @@ Each source may support some or all of the above types.  For example Github does
 To make this more concrete consider the case a software ticket.  
 ## Sources
 
-| Source  | Integration                                                                           |
-|---------|---------------------------------------------------------------------------------------|
-| Github  | [Webhooks](https://developer.github.com/webhooks/#events)                             |
-| Jenkins | [statistics-gatherer-plugin](https://github.com/jenkinsci/statistics-gatherer-plugin) |
-| JSON over HTTP | |
-| Gitlab | |
+| Source         | Integration                                                                           | Issues             | Pull Requests      | Builds             | Deploys            |
+|----------------|---------------------------------------------------------------------------------------|--------------------|--------------------|--------------------|--------------------|
+| Github         | [Webhooks](https://developer.github.com/webhooks/#events)                             | :white_check_mark: | :white_check_mark: | :x:                | :x:                |
+| Jenkins        | [statistics-gatherer-plugin](https://github.com/jenkinsci/statistics-gatherer-plugin) | :heavy_minus_sign: | :heavy_minus_sign: | :white_check_mark: | :white_check_mark: |
+| JSON over HTTP |                                                                                       | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Gitlab         |                                                                                       | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 
 ## Types
