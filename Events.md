@@ -17,13 +17,12 @@ A complete span is formed when both a start and an end event are received.
 ## Event Types
 ValueStream supports 4 event types:
 
-| Type         | Description |
-|--------------|-------------|
-| Issue        |             |
-| Pull Request |             |
-| Build        |             |
-| Deploy       |             |
-
+| Type         | Description                                                                                                                                                                                                                                                                                                                                             |
+|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Issue        | Represents work items.  This is a ticket or task.  It will eventually transition from  Todo to a completed state.  Usually represents the basic unit of work.  This is critical to measure because it is the foundational unit for work across the industry. Low issue  completion rates and long issue latencies are strong indicators of performance. |
+| Pull Request | A unit of code to be reviewed.  Code reviews are essential to measure because they are an often expensive synchronization point for multiple teams with in organization.  Long code reviews can indicate expensive cross team initiatives, complicated technologies, technical debt or cultural and prioritization issues.                              |
+| Build        |                                                                                                                                                                                                                                                                                                                                                         |
+| Deploy       |                   
 
 Each source may support some or all of the above types.  For example Github doesn't have action (build metrics) so is unable to support build and deploy metrics.  
 
