@@ -1,1 +1,1 @@
-ValueStream operates by listening to events from many [popular software engineering tools](./Events#sources).
+ValueStream operates by listening to events from many [popular software engineering tools](./Events#sources).  ValueStream is able too interpret these events and then to save them in a source agnostic format.  This provides a uniform view into events 
