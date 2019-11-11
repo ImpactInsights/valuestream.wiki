@@ -1,1 +1,1 @@
-?
+ValueStream operates by listening to events from many [popular software engineering tools](./Events).
