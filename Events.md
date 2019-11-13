@@ -2,6 +2,8 @@ ValueStream works by subscribing to events from multiple different sources.  It 
 
 << INSERT DIAGRAM ON EVENT TOPOLOGY >>
 
+ValueStream tracks events in order to measure DevOps progress, tool and process efficiency (https://services.google.com/fh/files/misc/state-of-devops-2019.pdf).
+
 ## What is an Event? 
 
 An event is an action.  It happens at a point in time.  
