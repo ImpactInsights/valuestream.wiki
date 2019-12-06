@@ -1,5 +1,5 @@
-## Why does ValueStream require a LightStep account? 
+### Why does ValueStream require a LightStep account? 
 
-## What are the Free Tier Limits? 
+### What are the Free Tier Limits? 
 
  
