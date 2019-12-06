@@ -8,6 +8,10 @@ ValueStream parses these events and standardizes them into a [uniform event form
 
 The above describes the [Events](./Events) level and enables seeing which actions are happening in a software delivery pipeline at any given time:
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/321963/70324841-8cd32000-17fe-11ea-80fc-7587da9120a4.png" width="500px">
+</p>
+
 
 <<< SHOW individuals sources with a ValueStream event layer on top >>>
 
