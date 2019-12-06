@@ -4,9 +4,11 @@ At its core, ValueStream operates by listening to events from many [popular soft
   <img src="https://user-images.githubusercontent.com/321963/70324408-69f43c00-17fd-11ea-9b81-9b247f8b78cf.png" width="500px">
 </p>
 
-It parses these events and standardizes them into a [uniform event format](https://opentracing.io/specification/).  This allows aggregating and querying events across all data sources. 
+ValueStream parses these events and standardizes them into a [uniform event format](https://opentracing.io/specification/).  This allows aggregating and querying events across all data sources. 
 
+The above desribes the [Events]((./Events) level and enables seeing which actions are happening in a software delivery pipeline at any given time. 
 
 <<< SHOW individuals sources with a ValueStream event layer on top >>>
 
-ValueStream is able too interpret these events and then to save them in a source agnostic format.  This provides a uniform view into events.  
+ValueStream is also able to tie events together into traces.  This is a layer on top of events and can be used to model a ValueStream and show the Why (causality) of what caused an event in the first place.  
+
