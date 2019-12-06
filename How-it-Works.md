@@ -20,5 +20,5 @@ ValueStream is also able to tie events together into traces.  This is a layer on
 
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/53025024/61565404-ed77e100-aa46-11e9-89f7-56ba7ba694ad.png" width="500px">
+  <img src="https://user-images.githubusercontent.com/53025024/61565404-ed77e100-aa46-11e9-89f7-56ba7ba694ad.png" width="750px">
 </p>
