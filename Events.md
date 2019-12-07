@@ -30,7 +30,7 @@ ValueStream supports a number of different event types:
 Each source may support some or all of the above types.  For example Github doesn't have action (build metrics) so is unable to support build and deploy metrics.  
 
 To make this more concrete consider the case a software ticket.  
-## Sources
+## Event Sources
 
 | Source             | Integration                                                                                                                               | Issues             | Pull Requests      | Builds | Deploys | Pipelines |
 |--------------------|-------------------------------------------------------------------------------------------------------------------------------------------|--------------------|--------------------|--------|---------|-----------|
