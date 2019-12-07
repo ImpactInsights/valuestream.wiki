@@ -34,10 +34,10 @@ To make this more concrete consider the case a software ticket.
 
 | Source         | Integration                                                                           | Issues             | Pull Requests      | Builds             | Deploys            |
 |----------------|---------------------------------------------------------------------------------------|--------------------|--------------------|--------------------|--------------------|
-| Github         | [Webhooks](https://developer.github.com/webhooks/#events)                             | :white_check_mark: | :white_check_mark: | :x:                | :x:                |
+| Github         | [Webhooks](https://developer.github.com/webhooks/#events)                             | :white_check_mark: | ✅ | :x:                | :x:                |
 | Jenkins        | [statistics-gatherer-plugin](https://github.com/jenkinsci/statistics-gatherer-plugin) | :heavy_minus_sign: | :heavy_minus_sign: | :white_check_mark: | :white_check_mark: |
-| JSON over HTTP | <LINK TO CUSTOM WEBHOOK SPEC/TUTORIAL>                                                | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Gitlab         | [Webhooks](https://docs.gitlab.com/ee/user/project/integrations/webhooks.html)        | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| JSON over HTTP | <LINK TO CUSTOM WEBHOOK SPEC/TUTORIAL>                                                | :white_check_mark: | ✅ | :white_check_mark: | :white_check_mark: |
+| Gitlab         | [Webhooks](https://docs.gitlab.com/ee/user/project/integrations/webhooks.html)        | :white_check_mark: | ✅ | :white_check_mark: | :white_check_mark: |
 
 ## Types
 
