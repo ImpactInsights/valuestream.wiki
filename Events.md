@@ -36,7 +36,7 @@ To make this more concrete consider the case a software ticket.
 |----------------|---------------------------------------------------------------------------------------|--------------------|--------------------|--------------------|--------------------|
 | Github         | [Webhooks](https://developer.github.com/webhooks/#events)                             | ✅ | ✅ | :x:                | :x:                |
 | Jenkins        | [statistics-gatherer-plugin](https://github.com/jenkinsci/statistics-gatherer-plugin) | :heavy_minus_sign: | :heavy_minus_sign: | ✅ | ✅ |
-| JSON over HTTP | <LINK TO CUSTOM WEBHOOK SPEC/TUTORIAL>                                                | ✅ | ✅ | ✅ | ✅ |
+| Custom HTTP (JSON) | [Tutorial](https://medium.com/valuestream-by-operational-analytics-inc/devops-observability-instrumenting-local-deployments-18b447e7d03e)                                                | ✅ | ✅ | ✅ | ✅ |
 | Gitlab         | [Webhooks](https://docs.gitlab.com/ee/user/project/integrations/webhooks.html)        | ✅ | ✅ | ✅ | ✅ |
 
 ## Types
