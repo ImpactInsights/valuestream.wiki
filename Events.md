@@ -32,12 +32,12 @@ Each source may support some or all of the above types.  For example Github does
 To make this more concrete consider the case a software ticket.  
 ## Sources
 
-| Source         | Integration                                                                           | Issues             | Pull Requests      | Builds             | Deploys            |
-|----------------|---------------------------------------------------------------------------------------|--------------------|--------------------|--------------------|--------------------|
-| Github         | [Webhooks](https://developer.github.com/webhooks/#events)                             | ✅ | ✅ | :x:                | :x:                |
-| Jenkins        | [statistics-gatherer-plugin](https://github.com/jenkinsci/statistics-gatherer-plugin) | :heavy_minus_sign: | :heavy_minus_sign: | ✅ | ✅ |
-| Custom HTTP (JSON) | [Tutorial](https://medium.com/valuestream-by-operational-analytics-inc/devops-observability-instrumenting-local-deployments-18b447e7d03e)                                                | ✅ | ✅ | ✅ | ✅ |
-| Gitlab         | [Webhooks](https://docs.gitlab.com/ee/user/project/integrations/webhooks.html)        | ✅ | ✅ | ✅ | ✅ |
+| Source             | Integration                                                                                                                               | Issues             | Pull Requests      | Builds | Deploys | Pipelines |
+|--------------------|-------------------------------------------------------------------------------------------------------------------------------------------|--------------------|--------------------|--------|---------|-----------|
+| Github             | [Webhooks](https://developer.github.com/webhooks/#events)                                                                                 | ✅                  | ✅                  | :x:    | :x:     | :x:       |
+| Jenkins            | [statistics-gatherer-plugin](https://github.com/jenkinsci/statistics-gatherer-plugin)                                                     | :heavy_minus_sign: | :heavy_minus_sign: | ✅      | ✅       | :x:       |
+| Custom HTTP (JSON) | [Tutorial](https://medium.com/valuestream-by-operational-analytics-inc/devops-observability-instrumenting-local-deployments-18b447e7d03e) | ✅                  | ✅                  | ✅      | ✅       | ✅         |
+| Gitlab             | [Webhooks](https://docs.gitlab.com/ee/user/project/integrations/webhooks.html)                                                            | ✅                  | ✅                  | ✅      | ✅       | ✅         |
 
 ## Types
 
