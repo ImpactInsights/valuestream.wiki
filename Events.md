@@ -29,8 +29,8 @@ ValueStream supports a number of different event types:
 
 Each source may support some or all of the above types.  For example Github doesn't have action (build metrics) so is unable to support build and deploy metrics.  
 
-To make this more concrete consider the case a software ticket.  
-## Event Sources
+ 
+## HTTP Server Supported Event Sources
 
 | Source             | Integration                                                                                                                               | Issues             | Pull Requests      | Builds             | Deploys            | CI Pipelines       | Sprint             |
 |--------------------|-------------------------------------------------------------------------------------------------------------------------------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
@@ -39,6 +39,9 @@ To make this more concrete consider the case a software ticket.
 | Custom HTTP (JSON) | [Tutorial](https://medium.com/valuestream-by-operational-analytics-inc/devops-observability-instrumenting-local-deployments-18b447e7d03e) | ✅                  | ✅                  | ✅                  | ✅                  | ✅                  | ✅                  |
 | Gitlab             | [Webhooks](https://docs.gitlab.com/ee/user/project/integrations/webhooks.html)                                                            | ✅                  | ✅                  | ✅                  | ✅                  | ✅                  | :heavy_minus_sign: |
 | Jira               | [Webhooks](https://developer.atlassian.com/server/jira/platform/webhooks/)                                                                | Kanban             | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: | ✅                  |
+
+## CLI Supported Event Sources
+- GitHub Pull Requests
 
 ## Types
 
